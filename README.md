@@ -1,1 +1,2 @@
-# neuro-brain-bot
+pyTelegramBotAPI
+requests
